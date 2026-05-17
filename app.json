@@ -19,6 +19,10 @@
         "projectId": "7f0846d1-a4d1-4f6d-8e73-be90c2607d47"
       }
     },
-    "owner": "yanivrw"
+    "owner": "yanivrw",
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite"
+    ]
   }
 }
