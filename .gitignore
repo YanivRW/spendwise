@@ -31,6 +31,16 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+
+# Android build
+android/app/build/
+android/.gradle/
+android/build/
+
+# iOS build
+ios/Pods/
+ios/build/
 
 # typescript
 *.tsbuildinfo
