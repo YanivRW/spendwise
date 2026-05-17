@@ -13,6 +13,12 @@
         "android.permission.FOREGROUND_SERVICE",
         "android.permission.RECEIVE_BOOT_COMPLETED"
       ]
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7f0846d1-a4d1-4f6d-8e73-be90c2607d47"
+      }
+    },
+    "owner": "yanivrw"
   }
 }
